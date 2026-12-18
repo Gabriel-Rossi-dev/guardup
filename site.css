@@ -1,0 +1,20 @@
+@font-face { font-family: Fredoka; src: url(fontes/Fredoka-Variable.ttf); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: Nunito; src: url(fontes/Nunito-Variable.ttf); font-weight: 200 1000; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 Nunito, system-ui, sans-serif; color: #3A2A1E; background: #FAF3E8; }
+h1, h2, h3, .botao { font-family: Fredoka, system-ui, sans-serif; font-weight: 600; line-height: 1.2; }
+a { color: #7E3A20; }
+header { background: #E9C9A5; }
+.dentro { max-width: 880px; margin: 0 auto; padding: 24px 20px; }
+nav { display: flex; justify-content: space-between; gap: 16px; }
+nav a { color: #3A2A1E; font-family: Fredoka, system-ui, sans-serif; }
+h1 { font-size: clamp(32px, 7vw, 48px); margin: 16px 0 8px; }
+h2 { font-size: 26px; margin: 40px 0 12px; }
+header img { image-rendering: pixelated; max-width: 150px; height: auto; display: block; border-radius: 28px; margin-top: 20px; }
+.botao { display: inline-block; background: #B5552F; color: #fff; text-decoration: none; padding: 12px 24px; border-radius: 10px; }
+.colunas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.cartao { background: #fff; border: 1px solid #E6D9C8; border-radius: 14px; padding: 4px 20px 12px; }
+.telas img { width: 100%; max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 18px; border: 1px solid #E6D9C8; }
+figure { margin: 0; text-align: center; }
+figcaption, .nota, footer { font-size: 14px; color: #6B5A4E; }
+footer { border-top: 1px solid #E6D9C8; margin-top: 40px; }
